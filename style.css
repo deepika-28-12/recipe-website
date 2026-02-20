@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #01060c;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  color: #ec6f08;
+  margin-bottom: 0.3em;
+}
+
+#country-list, #recipe-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.country-card, .recipe-card {
+  position: relative;
+  cursor: pointer;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.country-card img, .recipe-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+  user-select: none;
+}
+
+.country-card:hover, .recipe-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.country-card:hover img, .recipe-card:hover img {
+  transform: scale(1.1);
+}
+
+.country-card .overlay {
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,0.7), transparent);
+  width: 100%;
+  padding: 15px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.8rem;
+  text-align: center;
+  user-select: none;
+}
+
+.recipe-card h3 {
+  padding: 10px;
+  color: #222f3e;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+button {
+  background-color: #cfbb07;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #5f27cd;
+}
+
+main > img {
+  max-width: 50%;
+  border-radius: 15px;
+  margin:auto;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+section {
+  max-width: 1100px;
+  margin-bottom: 30px;
+}
+
+section h2 {
+  color: #e70619;
+  margin-bottom: 10px;
+  font-size: 50px;
+}
+
+ul, ol {
+  padding-left: 20px;
+  color: #555;
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  #country-list, #recipe-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.more-container {
+  margin-top: 30px;
+  text-align: center;
+}
+
+#more-button {
+  padding: 10px 25px;
+  font-size: 1rem;
+  background-color: #3b3b98;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+#more-button:hover {
+  background-color: #5f27cd;
+}
+#search-bar {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 2px solid yellow;
+  border-radius: 30px;
+  width: 300px;
+  max-width: 90vw;
+  margin-bottom: 20px;
+  outline: none;
+  color: yellow;
+  background: black;
+}
+
+#search-bar::placeholder {
+  color: #ccc;
+}
+#ingredients-list {
+  font-size: 1.5rem;
+  font-weight: bold; 
+   color:rgb(173, 161, 144);/* or any size you prefer */
+}
+#total-calories {
+  font-size: 40px;      /* your desired size */
+  color: white;         /* solid white color */
+  font-weight: bold;    /* optional: make the text thicker */
+}
+#preparation-steps {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color:rgb(173, 161, 144); /* or any size you prefer */
+}
+
+
+
